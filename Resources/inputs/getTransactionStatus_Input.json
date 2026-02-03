@@ -1,0 +1,13 @@
+{
+    "transactionID": "676786786787",
+    "licenceFilePath": "E:\\pavani\\license generation\\License file formats for eSign, Emdha, RSDS 1 (1)\\eSignIntegration Licence Management\\ABC123.lic",
+    "pfxPath": "E:\\env\\eSign\\Esign\\resources\\Test-Class3DocumentSigner2014.pfx",
+    "pfxPassword": "emudhra",
+    "pfxAlias": "1",
+    "proxyReq": false,
+    "proxyIp": "proxyIp",
+    "proxyPort": 0,
+    "sessionTimeout": 0,
+    "proxyUserID": "proxyUserID",
+    "proxyUserPassword": "proxyUserPassword"
+}
